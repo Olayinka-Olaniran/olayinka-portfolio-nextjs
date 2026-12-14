@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const ROLES = [
   'Frontend Engineer',
@@ -8,6 +8,7 @@ const ROLES = [
   'React + Next.js Builder',
   'Accessibility Advocate',
   'Pixel-Hunter',
+  'TypeScript + Next.js Developer',
 ];
 
 /**
@@ -21,9 +22,9 @@ function articleFor(word: string): 'A' | 'An' {
 }
 
 const STATS = [
-  { value: '6', label: 'Engineered Projects' },
-  { value: '9', label: 'Techniques Mapped' },
-  { value: '100%', label: 'JavaScript Fundamentals' },
+  { value: '7', label: 'Engineered Projects' },
+  { value: '16', label: 'Techniques Mapped' },
+  { value: '3', label: 'Next.js Projects' },
 ];
 
 const FOCUS_ITEMS = [
@@ -114,8 +115,8 @@ export default function Hero() {
         data-reveal-delay="280"
         className="mt-4 text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed"
       >
-        Frontend engineer building accessible, high-performance interfaces with{' '}
-        <span className="text-white font-medium">vanilla JavaScript fundamentals</span>{' '}
+        Frontend engineer building accessible, high-performance interfaces
+        with <span className="text-white font-medium">Next.js, React &amp; TypeScript</span>{' '}
         done exceptionally well.
       </p>
 
@@ -124,9 +125,9 @@ export default function Hero() {
         data-reveal-delay="340"
         className="mt-2 text-sm sm:text-base text-slate-400 max-w-xl"
       >
-        6 featured projects showcasing form parsing, live APIs, state
-        persistence, and interactive UI logic — grounded in core JavaScript
-        before scaling into React &amp; TypeScript.
+        7 featured projects — 4 vanilla JS, 3 Next.js/React/TypeScript —
+        showcasing form parsing, live APIs, state persistence, and interactive
+        UI logic, scaled from core JavaScript fundamentals.
       </p>
 
       {/* CTAs */}

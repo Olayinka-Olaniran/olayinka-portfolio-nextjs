@@ -36,13 +36,17 @@ interface ProjectNode {
 const SKILL_ICONS: Record<string, string> = {
   'form-validation': '/assets/icons/form-validation.svg',
   localstorage: '/assets/icons/localstorage.svg',
-  'custom-parser': '/assets/icons/custom-parser.svg',
   'fetch-api': '/assets/icons/fetch-api.svg',
   'modal-dialogs': '/assets/icons/modal-dialogs.svg',
   'array-methods': '/assets/icons/array-methods.svg',
   'dom-manipulation': '/assets/icons/dom-manipulation.svg',
   'async-await': '/assets/icons/async-await.svg',
-  'event-delegation': '/assets/icons/event-delegation.svg'
+  'event-delegation': '/assets/icons/event-delegation.svg',
+  nextjs: '/assets/icons/nextjs.svg',
+  'react-hooks': '/assets/icons/react-hooks.svg',
+  'filtering-search': '/assets/icons/filtering-search.svg',
+  'tailwindcss': '/assets/icons/tailwindcss.svg',
+  typescript: '/assets/icons/typescript.svg'
 };
 
 const TECH_ICONS = [
