@@ -14,7 +14,7 @@ export const projects: Project[] = [
     shortDescription: 'Compare prices, condition (new vs used) and review quality across Jumia, Jiji, Slot, 3CHUB and PayPorte — 617 real harvested listings plus a server-side live search.',
     fullDescription: 'DealScout links shoppers to live listings on Jumia (470), Jiji (108), Slot (51) plus registered live-search stores 3CHUB and PayPorte — 617 NGN-priced products, ≥50 per category, each surfaced with condition and review-count quality so a cheaper used listing is never mistaken for a better deal. Catalogue tab filters/sorts/paginates client-side; Live-search tab fetches fresh listings server-side across stores whose search pages read server-side (Jumia/3CHUB/PayPorte Shopify feeds, Jiji ?query=), degrading honestly to an open-on-store link for bot-walled stores. Sign-up/login, cart, price alerts and a sell flow run on Next.js API routes over a JSON file store. DealScout never processes payment — every Buy link opens the merchant page with rel="sponsored nofollow".',
     technologies: ['React', 'TypeScript', 'Next.js API Routes', 'Tailwind CSS v4'],
-    image: './assets/images/11-ecommerce-storefront.svg',
+    image: './assets/images/11-dealscout.svg',
     demoUrl: 'https://olayinka-olaniran.github.io/Assessment_Project_11/',
     repoUrl: 'https://github.com/Olayinka-Olaniran/DealScout',
     engineeringNotes: {

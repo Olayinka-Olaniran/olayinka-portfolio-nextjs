@@ -24,7 +24,7 @@ function articleFor(word: string): 'A' | 'An' {
 const STATS = [
   { value: '5', label: 'Engineered Projects' },
   { value: '16', label: 'Techniques Mapped' },
-  { value: '1', label: 'Next.js Projects' },
+  { value: '5', label: 'Live Demos & Open Source' },
 ];
 
 const FOCUS_ITEMS = [
@@ -125,7 +125,7 @@ export default function Hero() {
         data-reveal-delay="340"
         className="mt-2 text-sm sm:text-base text-slate-400 max-w-xl"
       >
-        5 featured projects — 4 vanilla JS, 1 Next.js/React/TypeScript —
+        5 featured projects — each with live demos and open source —
         showcasing form parsing, live APIs, state persistence, and interactive
         UI logic, scaled from core JavaScript fundamentals.
       </p>
