@@ -2,7 +2,7 @@ import { Skill } from '../types/portfolio';
 
 /**
  * Skill/Technique Graph Metadata — Complete
- * 16 verified techniques mapped to projects (including Next.js projects 10, 11, 12)
+ * 16 verified techniques mapped to projects (including Next.js project 11)
  */
 
 export const skills: Skill[] = [
@@ -11,7 +11,7 @@ export const skills: Skill[] = [
     name: 'Next.js App Router',
     category: 'Framework',
     icon: '/assets/icons/nextjs.svg',
-    projects: ['project-10', 'project-11', 'project-12'],
+    projects: ['project-11'],
     description: 'Building full-stack React applications with file-based routing, server components, and static export.'
   },
   {
@@ -19,7 +19,7 @@ export const skills: Skill[] = [
     name: 'TypeScript',
     category: 'Language',
     icon: '/assets/icons/typescript.svg',
-    projects: ['project-10', 'project-11', 'project-12'],
+    projects: ['project-11'],
     description: 'Type-safe JavaScript with interfaces, generics, and strict mode for robust applications.'
   },
   {
@@ -27,7 +27,7 @@ export const skills: Skill[] = [
     name: 'Tailwind CSS',
     category: 'Styling',
     icon: '/assets/icons/tailwindcss.svg',
-    projects: ['project-10', 'project-11', 'project-12'],
+    projects: ['project-11'],
     description: 'Utility-first CSS framework for rapid UI development without custom CSS.'
   },
   {
@@ -35,7 +35,7 @@ export const skills: Skill[] = [
     name: 'React Hooks (useState)',
     category: 'React',
     icon: '/assets/icons/react-hooks.svg',
-    projects: ['project-10', 'project-11', 'project-12'],
+    projects: ['project-11'],
     description: 'Managing local component state with useState for interactive UIs.'
   },
   {
@@ -43,7 +43,7 @@ export const skills: Skill[] = [
     name: 'Filtering & Search',
     category: 'Algorithm',
     icon: '/assets/icons/filtering-search.svg',
-    projects: ['project-10', 'project-11', 'project-12'],
+    projects: ['project-11'],
     description: 'Client-side filtering by category and search queries across datasets.'
   },
   {
@@ -51,7 +51,7 @@ export const skills: Skill[] = [
     name: 'Modal Dialogs',
     category: 'UI Components',
     icon: '/assets/icons/modal-dialogs.svg',
-    projects: ['project-04', 'project-07', 'project-09', 'project-11', 'project-12'],
+    projects: ['project-04', 'project-07', 'project-09', 'project-11'],
     description: 'Native and custom modal/dialog components for focused interactions.'
   },
   {
@@ -107,7 +107,7 @@ export const skills: Skill[] = [
     name: 'Array Methods (map/filter)',
     category: 'JavaScript',
     icon: '/assets/icons/array-methods.svg',
-    projects: ['project-04', 'project-09', 'project-10', 'project-11', 'project-12'],
+    projects: ['project-04', 'project-09', 'project-11'],
     description: 'Functional array operations for transforming collections.'
   },
   {

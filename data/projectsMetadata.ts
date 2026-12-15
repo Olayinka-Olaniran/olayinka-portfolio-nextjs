@@ -2,28 +2,11 @@ import { Project } from '../types/portfolio';
 
 /**
  * Projects Metadata — Complete
- * 7 featured projects with engineering notes
+ * 5 featured projects with engineering notes
  */
 
 export const projects: Project[] = [
-  {
-    id: '10',
-    tags: ['Internship Board', 'TypeScript', 'Next.js', 'Filtering'],
-    title: 'Internship Board',
-    shortDescription: 'A curated internship listing platform with filtering by work type and search across companies, roles, and locations.',
-    fullDescription: 'A Next.js app displaying 10 internship opportunities from top tech companies. Filter by remote/onsite/hybrid work type, search by company/role/location, and view detailed internship descriptions with application links.',
-    technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
-    image: './assets/images/10-internship-board.svg',
-    demoUrl: 'https://olayinka-olaniran.github.io/Assessment_Project_10/',
-    repoUrl: 'https://github.com/Olayinka-Olaniran/Assessment_Project_10',
-    engineeringNotes: {
-      problem: 'Needed a curated platform to showcase 10 internship opportunities from top tech companies with filtering and search functionality.',
-      keyDecision: 'Used Next.js with TypeScript for type safety, Tailwind CSS for styling, and React useState for client-side filtering state. Each internship card provides key details at a glance.',
-      challenge: 'Getting the TypeScript types correct for the internship data structure, especially the union type for work filters, required careful design to avoid the "Argument of type string is not assignable to parameter of type SetStateError" issue.',
-      hindsight: 'The type refinement using Exclude<> resolved the build error and made the filter UI much more robust.'
-    },
-    skillsUsed: ['react', 'typescript', 'next.js', 'tailwind css', 'useState', 'filtering']
-  },
+
   {
     id: '11',
     tags: ['Price Comparison', 'Next.js API Routes', 'Auth', 'TypeScript'],
@@ -37,29 +20,12 @@ export const projects: Project[] = [
     engineeringNotes: {
       problem: 'Nigerian shoppers cannot compare the same product across local stores (Jumia new retail vs Jiji pre-owned), seeing only prices without condition or review quality.',
       keyDecision: 'Harvested real listings (Jumia/Jiji/Slot product pages) into a JSON catalogue instead of inventing products; live search runs server-side in lib/extract.ts and honestly reports blocked stores instead of faking offers. Auth/cart/alerts as API routes over a file store; Track modal rendered via createPortal to document.body so fixed positioning escapes the card\'s overflow-hidden.',
-      challenge: 'Six stores (Konga, Temu, Shein, eBay, AliExpress, Amazon) all served JS shells/captcha/404 to automated fetchers — live-tested each, dropped them, and kept only the three with readable listings. Also fixed white-on-light pill text (brand colours darkened to WCAG AA) and a ?tab=live highlight that did not react to the URL.',
+      challenge: 'Eight stores (Konga, Temu, Shein, eBay, AliExpress, Amazon, Kilimall NG, PhonePlace) all served JS shells/captcha/404 to automated fetchers — live-tested each, dropped them, and replaced the two dead globals (AliExpress/Amazon) with Shopify stores 3CHUB and PayPorte whose search feeds read server-side. Also fixed white-on-light pill text (brand colours darkened to WCAG AA) and a ?tab=live highlight that did not react to the URL.',
       hindsight: 'Test reachability before designing around a data source; surface condition and review volume per offer, because the cheapest listing is often used/low-review. Portal modals out of transformed ancestors.'
     },
     skillsUsed: ['react', 'typescript', 'next.js', 'tailwind css v4', 'useState', 'fetch-api', 'async-await', 'form-validation', 'modal-dialogs', 'api routes']
   },
-  {
-    id: '12',
-    tags: ['Resource Directory', 'TypeScript', 'Next.js', 'Filtering'],
-    title: 'Resource Directory',
-    shortDescription: 'A curated directory of developer tools and resources with category filtering, search, and detail modals.',
-    fullDescription: 'A Next.js resource directory featuring 12 developer tools (React docs, Tailwind, TypeScript, Vercel, Supabase, Framer Motion, Radix, Lucide, Zod, shadcn/ui, React Query, MDX). Category filtering, free/total search, and interactive detail modals for each resource.',
-    technologies: ['React', 'TypeScript', 'Next.js', 'Tailwind CSS'],
-    image: './assets/images/12-resource-directory.svg',
-    demoUrl: 'https://olayinka-olaniran.github.io/Assessment_Project_12/',
-    repoUrl: 'https://github.com/Olayinka-Olaniran/Assessment_Project_12',
-    engineeringNotes: {
-      problem: 'Needed a curated directory of developer resources with search and filtering capabilities, all in Next.js with TypeScript.',
-      keyDecision: 'Used Next.js with TypeScript and Tailwind CSS, RESOURCES array of 12 dev tools with category/free filters, search functionality, and detail modals using next/link. All conditional classNames correctly use backtick template literals.',
-      challenge: 'Ensuring all conditional classNames in the resource cards and modals use backtick syntax (not double-quotes with ${}) to avoid JSX parse failures during build.',
-      hindsight: 'Project 12 was the cleanest of the three — all template literals correctly used from the start, making it the most robust of the three Next.js apps.'
-    },
-    skillsUsed: ['react', 'typescript', 'next.js', 'tailwind css', 'useState', 'filtering', 'modals', 'next/link']
-  },
+
   {
     id: '04',
     tags: ['Data Table', 'Report Cards', 'Live Search'],
