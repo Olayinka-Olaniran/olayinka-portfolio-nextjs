@@ -16,7 +16,7 @@ export const projects: Project[] = [
     technologies: ['React', 'TypeScript', 'Next.js API Routes', 'Tailwind CSS v4'],
     image: './assets/images/11-ecommerce-storefront.svg',
     demoUrl: 'https://olayinka-olaniran.github.io/Assessment_Project_11/',
-    repoUrl: 'https://github.com/Olayinka-Olaniran/Assessment_Project_11',
+    repoUrl: 'https://github.com/Olayinka-Olaniran/DealScout',
     engineeringNotes: {
       problem: 'Nigerian shoppers cannot compare the same product across local stores (Jumia new retail vs Jiji pre-owned), seeing only prices without condition or review quality.',
       keyDecision: 'Harvested real listings (Jumia/Jiji/Slot product pages) into a JSON catalogue instead of inventing products; live search runs server-side in lib/extract.ts and honestly reports blocked stores instead of faking offers. Auth/cart/alerts as API routes over a file store; Track modal rendered via createPortal to document.body so fixed positioning escapes the card\'s overflow-hidden.',
