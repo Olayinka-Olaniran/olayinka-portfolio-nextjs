@@ -12,7 +12,7 @@
 
 [build]
   command = "npm run build"
-  publish = ".next"
+  publish = "out"
 
 [build.environment]
   # Pin the Node version so local + Netlify builds match.
